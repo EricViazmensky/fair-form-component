@@ -1,11 +1,21 @@
-import { createRouter, createWebHistory } from 'vue-router';
-import * as HelloWorld from '../components/HelloWorld.vue';
+import {
+  createRouter,
+  createWebHistory,
+  type RouteRecordRaw,
+} from "vue-router";
+import HelloWorld from "../components/HelloWorld.vue";
+import SurveyView from "../views/surveys/SurveyView.vue";
 
-const routes = [
+const routes: RouteRecordRaw[] = [
   {
-    path: '/',
-    name: 'home',
+    path: "/",
+    name: "home",
     component: HelloWorld,
+  },
+  {
+    path: "/survey",
+    name: "survey",
+    component: SurveyView,
   },
 ];
 
