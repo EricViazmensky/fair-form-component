@@ -1,0 +1,22 @@
+{
+  "categories": [
+    {
+      "id": "Cat1",
+      "name": "Category 1",
+      "description": "This is the first category of questions",
+      "order": 1
+    },
+    {
+      "id": "Cat2",
+      "name": "Category 2",
+      "description": "This is the second category of questions",
+      "order": 2
+    },
+    {
+      "id": "Cat3",
+      "name": "Category 3",
+      "description": "This is the third category of questions",
+      "order": 3
+    }
+  ]
+}
